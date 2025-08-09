@@ -1,0 +1,41 @@
+name: jin_ui_01
+description: "JIN-UI-01 企业级 Flutter UI 模板库 - 现代化、可复用的组件生态系统"
+version: 1.0.0
+homepage: https://github.com/your-org/jin-ui-01
+repository: https://github.com/your-org/jin-ui-01
+issue_tracker: https://github.com/your-org/jin-ui-01/issues
+
+environment:
+  sdk: ^3.8.0
+  flutter: ">=3.16.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # 模板库资源
+  assets:
+    - assets/icons/
+    - assets/images/
+    - assets/animations/
+  
+  # 自定义字体
+  fonts:
+    - family: WorkSans
+      fonts:
+        - asset: assets/fonts/WorkSans-Regular.ttf
+        - asset: assets/fonts/WorkSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/WorkSans-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/WorkSans-Bold.ttf
+          weight: 700 
